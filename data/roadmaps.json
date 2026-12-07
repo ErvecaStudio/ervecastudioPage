@@ -87,16 +87,6 @@
           "linkPermanent": false
         },
         {
-          "date": "2026-12-05",
-          "dateLabel": "1 diciembre 2026",
-          "title": "Indie Soul Fest",
-          "description": "Presentamos Almazuela Picross a este evento digital con demos artesanales sin IA generativa de más de 25 estudios.",
-          "image": "../img/SoulFest2026.webp",
-          "place": "Online",
-          "link": "https://www.playnotes.es/events",
-          "linkPermanent": false
-        },
-        {
           "date": "2026-12-06",
           "dateLabel": "6 diciembre 2026",
           "title": "Mercado de Artesanía",
@@ -114,6 +104,16 @@
           "image": "../img/OrtigosaDic_2026.webp",
           "place": "Plaza Alberta Martínez, Ortigosa de Cameros",
           "link": "",
+          "linkPermanent": false
+        },
+        {
+          "date": "2026-12-31",
+          "dateLabel": "1-31 diciembre 2026",
+          "title": "Indie Soul Fest",
+          "description": "Presentamos Almazuela Picross a este evento digital con demos artesanales sin IA generativa de más de 25 estudios.",
+          "image": "../img/SoulFest2026.webp",
+          "place": "Online",
+          "link": "https://www.indiesoulfest.com/",
           "linkPermanent": false
         }
       ]

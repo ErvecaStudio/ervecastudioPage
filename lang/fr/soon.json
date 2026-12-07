@@ -60,11 +60,6 @@
             "title": "6es Journées de la création numérique et du jeu vidéo de Navarre",
             "description": "Un événement qui réunit la communauté autour du jeu vidéo et où nous présenterons nos deux titres : Almazuela Picross et Erveca : Goddess of the skies."
           },
-          "2026-12-05": {
-            "dateLabel": "1er décembre 2026",
-            "description": "Nous présentons Almazuela Picross à cet événement numérique avec des démos artisanales, sans IA générative, de plus de 25 studios.",
-            "place": "En ligne"
-          },
           "2026-12-06": {
             "dateLabel": "6 décembre 2026",
             "title": "Marché artisanal",
@@ -74,6 +69,11 @@
             "dateLabel": "7 décembre 2026",
             "title": "Marché artisanal de Santa Lucía",
             "description": "Nous présenterons Almazuela Picross et Erveca : Goddess of the skies au marché artisanal d'Ortigosa, avec notre propre stand entouré d'artisans locaux."
+          },
+            "2026-12-31": {
+            "dateLabel": "1-31 décembre 2026",
+            "description": "Nous présentons Almazuela Picross à cet événement numérique avec des démos artisanales, sans IA générative, de plus de 25 studios.",
+            "place": "En ligne"
           }
         }
       },

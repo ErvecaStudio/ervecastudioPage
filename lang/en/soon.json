@@ -59,10 +59,6 @@
             "title": "6th Digital Creation and Video Games Conference of Navarre",
             "description": "An event that brings together the community around video games, where we'll show our two titles: Almazuela Picross and Erveca: Goddess of the skies."
           },
-          "2026-12-05": {
-            "dateLabel": "1 December 2026",
-            "description": "We present Almazuela Picross at this digital event with handcrafted demos, without generative AI, from more than 25 studios."
-          },
           "2026-12-06": {
             "dateLabel": "6 December 2026",
             "title": "Crafts Market",
@@ -72,6 +68,10 @@
             "dateLabel": "7 December 2026",
             "title": "Santa Lucía Crafts Market",
             "description": "We'll present Almazuela Picross and Erveca: Goddess of the skies at the Ortigosa crafts market, with our own stand surrounded by local artisans."
+          },
+          "2026-12-31": {
+            "dateLabel": "1-31 December 2026",
+            "description": "We present Almazuela Picross at this digital event with handcrafted demos, without generative AI, from more than 25 studios."
           }
         }
       },
