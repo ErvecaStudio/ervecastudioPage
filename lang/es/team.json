@@ -11,12 +11,15 @@
   "isabel.role": "Diseño",
   "isabel.bio": "Isabel se encarga del diseño de Erveca Studio, compaginando el proyecto con su trabajo como ayudante de cocina y sus estudios. Su mirada da forma al universo visual y narrativo de cada juego.",
   "collab.title": "Colaboraciones",
-  "collab.intro": "A Samuel e Isabel se suma la colaboración puntual de otros profesionales que aportan su oficio a cada proyecto.",
+  "collab.intro": "Además, contamos con la colaboración puntual de otros profesionales que aportan su oficio a cada proyecto.",
   "daniel.alt": "Daniel Aguirre, Badabum Music Studio",
   "daniel.bio": "Compositor de la banda sonora original de los juegos de Erveca Studio.",
   "pradillo.alt": "Vista del pueblo de Pradillo, La Rioja",
   "base.label": "Nuestra base",
   "base.title": "Pradillo, <em>Camero Nuevo</em>",
   "base.p1": "Pradillo es un pequeño municipio de la sierra riojana, en la comarca de Camero Nuevo, a 880 metros de altitud. Con poco más de sesenta habitantes, es el lugar donde nace y se desarrolla cada uno de nuestros proyectos.",
-  "base.p2": "Trabajar desde aquí no es una limitación: es la razón de ser de Erveca Studio. Creemos que el medio rural puede ser un lugar desde el que crear cultura digital con identidad propia, y nuestros juegos son la forma en que devolvemos al pueblo lo que nos da."
+  "base.p2": "Trabajar desde aquí no es una limitación: es la razón de ser de Erveca Studio. Creemos que el medio rural puede ser un lugar desde el que crear cultura digital con identidad propia, y nuestros juegos son la forma en que devolvemos al pueblo lo que nos da.",
+  "awards.title": "Reconocimientos",
+  "awards.intro": "Nuestro trabajo ha sido reconocido fuera de nuestra comarca. Muchas gracias a todos los que nos apoyan y nos ayudan a seguir creando desde La Rioja.",
+  "award1.desc": "Premio que reconoce el trabajo de jóvenes riojanos, en su cuarta edición."
 }
